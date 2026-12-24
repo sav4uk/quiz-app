@@ -1,0 +1,14 @@
+# packages: anyone can reinstall them
+.venv/
+
+# Python's temporary files 
+__pycache__/
+.pytest_cache/
+
+# secrets
+.env
+
+# Mac OS
+.DS_Store
+
+
